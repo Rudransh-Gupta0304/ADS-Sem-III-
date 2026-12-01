@@ -69,7 +69,6 @@ public:
             cout << "Priority Queue is empty.\n";
             return;
         }
-
         Node* temp = front;
         Node* maxNode = front;
 
